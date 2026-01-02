@@ -1,0 +1,3 @@
+com\rrbookmydj\api_gateway\ApiGatewayApplication.class
+com\rrbookmydj\api_gateway\util\JwtUtil.class
+com\rrbookmydj\api_gateway\security\JwtAuthenticationFilter.class
